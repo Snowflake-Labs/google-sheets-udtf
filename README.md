@@ -370,3 +370,10 @@ Data governance is important, but so is agility. By implementing a secure, gover
 Each team gets their own service account, their own access controls, and their own audit trail. Analysts can join authoritative warehouse data with the messy, human-speed data of the real world, without the friction of ETL pipelines—and without compromising security.
 
 Stop the CSV shuffle. Start querying.
+
+---
+# Disclaimer
+
+License: Apache 2.0
+
+This is not an official Snowflake product or feature.
